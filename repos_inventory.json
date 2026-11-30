@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T10:25:38.647275",
+  "generated_at": "2026-11-30T11:13:30.122638",
   "total_repos": 95,
   "by_status": {
     "Active": [
@@ -30,11 +30,9 @@
       "energy-jumping-ring",
       "energy-motor",
       "energy-pendulum",
-      "ext-ariel-powers-of-10",
       "ftc-connect-4-robot",
       "ftc-lazer-drawing",
       "ftc-photogrammetry",
-      "ftc-shoes-ai",
       "illusions-no-code-projects",
       "train_outside"
     ],
@@ -85,6 +83,7 @@
       "ext-ariel-jumping-ring",
       "ext-ariel-multimedia",
       "ext-ariel-particle-excelerator",
+      "ext-ariel-powers-of-10",
       "ext-ariel-wigler",
       "flashlight-in-the-dark",
       "ftc-WireBender-master",
@@ -92,6 +91,7 @@
       "ftc-dropping-drops",
       "ftc-gatorade-water-drawings",
       "ftc-photopolymer",
+      "ftc-shoes-ai",
       "ftf-water-meter-card",
       "illusions-aims",
       "illusions-illusions",
@@ -105,6 +105,11 @@
     ]
   },
   "by_exhibit": {
+    "bear": [
+      "bear-bear-eyes",
+      "bear-no-code-projects",
+      "bear-rentgen"
+    ],
     "tru": [
       "tru-eye-tracking",
       "tru-fortune-teller",
@@ -122,11 +127,6 @@
       "flashlight-in-the-dark",
       "train_outside",
       "useful-scripts"
-    ],
-    "bear": [
-      "bear-bear-eyes",
-      "bear-no-code-projects",
-      "bear-rentgen"
     ],
     "energy": [
       "energy-3-languages",
@@ -231,6 +231,21 @@
   },
   "repos": [
     {
+      "name": "bear-rentgen",
+      "url": "https://github.com/jerusalem-science-museum/bear-rentgen",
+      "description": "rfid reader for broken arm bear in exhibition",
+      "status": "Active",
+      "exhibit": "bear",
+      "archived": false,
+      "language": "Shell",
+      "topics": [],
+      "last_updated": "2026-11-25T13:33:38Z",
+      "created_at": "2026-10-21T08:37:53Z",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
+    {
       "name": "tru-polygraph",
       "url": "https://github.com/jerusalem-science-museum/tru-polygraph",
       "description": "polygraph using heartrate sensor + skin conductivity",
@@ -316,21 +331,6 @@
       "topics": [],
       "last_updated": "2026-11-04T10:29:59Z",
       "created_at": "2026-10-25T10:33:27Z",
-      "stars": 0,
-      "forks": 0,
-      "is_fork": false
-    },
-    {
-      "name": "bear-rentgen",
-      "url": "https://github.com/jerusalem-science-museum/bear-rentgen",
-      "description": "rfid reader for broken arm bear in exhibition",
-      "status": "Active",
-      "exhibit": "bear",
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "last_updated": "2026-10-29T15:13:15Z",
-      "created_at": "2026-10-21T08:37:53Z",
       "stars": 0,
       "forks": 0,
       "is_fork": false
@@ -684,7 +684,7 @@
       "name": "ext-ariel-powers-of-10",
       "url": "https://github.com/jerusalem-science-museum/ext-ariel-powers-of-10",
       "description": "changup of the original powers of ten video for Ariel Uni purposes.",
-      "status": "Maintenance",
+      "status": "Dormant",
       "exhibit": "ext",
       "archived": false,
       "language": "Python",
@@ -699,7 +699,7 @@
       "name": "ftc-shoes-ai",
       "url": "https://github.com/jerusalem-science-museum/ftc-shoes-ai",
       "description": "a webpage that lets you describe a shoe and using openAI generates an image.",
-      "status": "Maintenance",
+      "status": "Dormant",
       "exhibit": "ftc",
       "archived": false,
       "language": "JavaScript",

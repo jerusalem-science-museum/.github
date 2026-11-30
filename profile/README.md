@@ -1,6 +1,6 @@
 # Organization Repository Index
 
-**Last Updated:** 2026-11-23 10:25:38 UTC
+**Last Updated:** 2026-11-30 11:13:30 UTC
 
 **Total Repositories:** 95
 
@@ -33,7 +33,7 @@
 |------|-------------|----------|--------|--------------|
 | [bear-eyes](https://github.com/jerusalem-science-museum/bear-bear-eyes) | N/A | N/A | Dormant | 2025-12-17 |
 | [no-code-projects](https://github.com/jerusalem-science-museum/bear-no-code-projects) | N/A | N/A | Maintenance | 2026-07-29 |
-| [rentgen](https://github.com/jerusalem-science-museum/bear-rentgen) | rfid reader for broken arm bear in exhibition | Python | Active | 2026-10-29 |
+| [rentgen](https://github.com/jerusalem-science-museum/bear-rentgen) | rfid reader for broken arm bear in exhibition | Shell | Active | 2026-11-25 |
 
 </details>
 
@@ -99,7 +99,7 @@
 | [ariel-jumping-ring](https://github.com/jerusalem-science-museum/ext-ariel-jumping-ring) | N/A | C | Dormant | 2025-12-17 |
 | [ariel-multimedia](https://github.com/jerusalem-science-museum/ext-ariel-multimedia) | N/A | C++ | Dormant | 2025-12-17 |
 | [ariel-particle-excelerator](https://github.com/jerusalem-science-museum/ext-ariel-particle-excelerator) | Particle Excelerator exhibition for Ariel university. | C++ | Dormant | 2025-12-21 |
-| [ariel-powers-of-10](https://github.com/jerusalem-science-museum/ext-ariel-powers-of-10) | changup of the original powers of ten video for Ariel Uni pu | Python | Maintenance | 2026-06-02 |
+| [ariel-powers-of-10](https://github.com/jerusalem-science-museum/ext-ariel-powers-of-10) | changup of the original powers of ten video for Ariel Uni pu | Python | Dormant | 2026-06-02 |
 | [ariel-wigler](https://github.com/jerusalem-science-museum/ext-ariel-wigler) | N/A | C++ | Dormant | 2025-12-17 |
 
 </details>
@@ -117,7 +117,7 @@
 | [lazer-drawing](https://github.com/jerusalem-science-museum/ftc-lazer-drawing) | N/A | Python | Maintenance | 2026-06-18 |
 | [photogrammetry](https://github.com/jerusalem-science-museum/ftc-photogrammetry) | a multicam setup for creating a 3d model of a visitor's head | Python | Maintenance | 2026-08-21 |
 | [photopolymer](https://github.com/jerusalem-science-museum/ftc-photopolymer) | N/A | N/A | Dormant | 2025-12-17 |
-| [shoes-ai](https://github.com/jerusalem-science-museum/ftc-shoes-ai) | a webpage that lets you describe a shoe and using openAI gen | JavaScript | Maintenance | 2026-05-28 |
+| [shoes-ai](https://github.com/jerusalem-science-museum/ftc-shoes-ai) | a webpage that lets you describe a shoe and using openAI gen | JavaScript | Dormant | 2026-05-28 |
 | [WireBender-master](https://github.com/jerusalem-science-museum/ftc-WireBender-master) | N/A | Python | Dormant | 2026-01-26 |
 
 </details>
