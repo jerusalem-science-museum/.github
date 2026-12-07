@@ -1,8 +1,8 @@
 # Organization Repository Index
 
-**Last Updated:** 2026-11-30 11:13:30 UTC
+**Last Updated:** 2026-12-07 11:07:02 UTC
 
-**Total Repositories:** 95
+**Total Repositories:** 96
 
 
 📖 **[Museum Wiki](https://github.com/jerusalem-science-museum/.github/wiki)** - Documentation and guides
@@ -75,14 +75,14 @@
 | [heating-wires](https://github.com/jerusalem-science-museum/energy-heating-wires) | N/A | C | Dormant | 2026-05-14 |
 | [horsepower](https://github.com/jerusalem-science-museum/energy-horsepower) | N/A | C | Maintenance | 2026-07-12 |
 | [how-the-sun-sets-things-in-motion](https://github.com/jerusalem-science-museum/energy-how-the-sun-sets-things-in-motion) | N/A | N/A | Dormant | 2025-12-17 |
-| [hydroflame](https://github.com/jerusalem-science-museum/energy-hydroflame) | N/A | C | Maintenance | 2026-06-07 |
+| [hydroflame](https://github.com/jerusalem-science-museum/energy-hydroflame) | N/A | C | Dormant | 2026-06-07 |
 | [hydrogen-rocket](https://github.com/jerusalem-science-museum/energy-hydrogen-rocket) | N/A | C | Maintenance | 2026-08-20 |
 | [incondescent-vs-led](https://github.com/jerusalem-science-museum/energy-incondescent-vs-led) | N/A | C++ | Dormant | 2025-12-17 |
 | [information](https://github.com/jerusalem-science-museum/energy-information) | information | Shell | Dormant | 2026-05-25 |
 | [jumping-ring](https://github.com/jerusalem-science-museum/energy-jumping-ring) | N/A | Python | Maintenance | 2026-07-12 |
 | [light-a-fire](https://github.com/jerusalem-science-museum/energy-light-a-fire) | N/A | Python | Active | 2026-10-29 |
-| [log-python](https://github.com/jerusalem-science-museum/energy-log-python) | N/A | HTML | Active | 2026-09-01 |
-| [motor](https://github.com/jerusalem-science-museum/energy-motor) | N/A | C++ | Maintenance | 2026-06-03 |
+| [log-python](https://github.com/jerusalem-science-museum/energy-log-python) | N/A | HTML | Maintenance | 2026-09-01 |
+| [motor](https://github.com/jerusalem-science-museum/energy-motor) | N/A | C++ | Dormant | 2026-06-03 |
 | [pendulum](https://github.com/jerusalem-science-museum/energy-pendulum) | N/A | C++ | Maintenance | 2026-07-12 |
 | [skip-sceen](https://github.com/jerusalem-science-museum/energy-skip-sceen) | N/A | C++ | Dormant | 2026-03-10 |
 | [transformator](https://github.com/jerusalem-science-museum/energy-transformator) | N/A | C | Dormant | 2026-02-22 |
@@ -168,10 +168,11 @@
 </details>
 
 <details>
-  <summary><strong>Truth Exhibition 2027</strong> (5 repos)</summary>
+  <summary><strong>Truth Exhibition 2027</strong> (6 repos)</summary>
 
 | Repo | Description | Language | Status | Last Updated |
 |------|-------------|----------|--------|--------------|
+| [conf-bias](https://github.com/jerusalem-science-museum/tru-conf-bias) | Exhibit that demonstrates the confirmation bias | C++ | Active | 2026-12-02 |
 | [eye-tracking](https://github.com/jerusalem-science-museum/tru-eye-tracking) | eye tracking for the Truth Exhibition | JavaScript | Active | 2026-11-04 |
 | [fortune-teller](https://github.com/jerusalem-science-museum/tru-fortune-teller) | simple webapp that let's you choose which fortune teller see | HTML | Active | 2026-10-01 |
 | [opinion-or-fact](https://github.com/jerusalem-science-museum/tru-opinion-or-fact) | rfid readers for the visitors to decide if the sayings on th | Python | Active | 2026-11-05 |

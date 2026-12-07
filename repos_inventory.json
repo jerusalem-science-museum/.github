@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T11:13:30.122638",
-  "total_repos": 95,
+  "generated_at": "2026-12-07T11:07:02.260872",
+  "total_repos": 96,
   "by_status": {
     "Active": [
       ".github",
       "arad-scale-plot",
       "bear-rentgen",
       "energy-light-a-fire",
-      "energy-log-python",
       "ftc-cartesian-polar-plotters",
       "leonardo-flying-wings",
       "space-rfid-what-to-take",
+      "tru-conf-bias",
       "tru-eye-tracking",
       "tru-fortune-teller",
       "tru-opinion-or-fact",
@@ -25,10 +25,9 @@
       "energy-air-pressure",
       "energy-chliran",
       "energy-horsepower",
-      "energy-hydroflame",
       "energy-hydrogen-rocket",
       "energy-jumping-ring",
-      "energy-motor",
+      "energy-log-python",
       "energy-pendulum",
       "ftc-connect-4-robot",
       "ftc-lazer-drawing",
@@ -74,8 +73,10 @@
       "energy-generator",
       "energy-heating-wires",
       "energy-how-the-sun-sets-things-in-motion",
+      "energy-hydroflame",
       "energy-incondescent-vs-led",
       "energy-information",
+      "energy-motor",
       "energy-skip-sceen",
       "energy-transformator",
       "ext-ariel-acceleration-circuit",
@@ -105,17 +106,18 @@
     ]
   },
   "by_exhibit": {
-    "bear": [
-      "bear-bear-eyes",
-      "bear-no-code-projects",
-      "bear-rentgen"
-    ],
     "tru": [
+      "tru-conf-bias",
       "tru-eye-tracking",
       "tru-fortune-teller",
       "tru-opinion-or-fact",
       "tru-polygraph",
       "tru-ten-shekel"
+    ],
+    "bear": [
+      "bear-bear-eyes",
+      "bear-no-code-projects",
+      "bear-rentgen"
     ],
     "uncategorized": [
       ".github",
@@ -230,6 +232,21 @@
     ]
   },
   "repos": [
+    {
+      "name": "tru-conf-bias",
+      "url": "https://github.com/jerusalem-science-museum/tru-conf-bias",
+      "description": "Exhibit that demonstrates the confirmation bias",
+      "status": "Active",
+      "exhibit": "tru",
+      "archived": false,
+      "language": "C++",
+      "topics": [],
+      "last_updated": "2026-12-02T12:57:10Z",
+      "created_at": "2026-12-02T10:53:27Z",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
     {
       "name": "bear-rentgen",
       "url": "https://github.com/jerusalem-science-museum/bear-rentgen",
@@ -429,7 +446,7 @@
       "name": "energy-log-python",
       "url": "https://github.com/jerusalem-science-museum/energy-log-python",
       "description": null,
-      "status": "Active",
+      "status": "Maintenance",
       "exhibit": "energy",
       "archived": false,
       "language": "HTML",
@@ -654,7 +671,7 @@
       "name": "energy-hydroflame",
       "url": "https://github.com/jerusalem-science-museum/energy-hydroflame",
       "description": null,
-      "status": "Maintenance",
+      "status": "Dormant",
       "exhibit": "energy",
       "archived": false,
       "language": "C",
@@ -669,7 +686,7 @@
       "name": "energy-motor",
       "url": "https://github.com/jerusalem-science-museum/energy-motor",
       "description": null,
-      "status": "Maintenance",
+      "status": "Dormant",
       "exhibit": "energy",
       "archived": false,
       "language": "C++",
