@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-07T11:07:02.260872",
+  "generated_at": "2026-12-14T16:58:30.336440",
   "total_repos": 96,
   "by_status": {
     "Active": [
       ".github",
       "arad-scale-plot",
+      "bear-no-code-projects",
       "bear-rentgen",
       "energy-light-a-fire",
       "ftc-cartesian-polar-plotters",
@@ -21,7 +22,6 @@
     "Maintenance": [
       "Mekorot-AR-Sandbox",
       "arad-rdworks-hack",
-      "bear-no-code-projects",
       "energy-air-pressure",
       "energy-chliran",
       "energy-horsepower",
@@ -106,6 +106,11 @@
     ]
   },
   "by_exhibit": {
+    "bear": [
+      "bear-bear-eyes",
+      "bear-no-code-projects",
+      "bear-rentgen"
+    ],
     "tru": [
       "tru-conf-bias",
       "tru-eye-tracking",
@@ -113,11 +118,6 @@
       "tru-opinion-or-fact",
       "tru-polygraph",
       "tru-ten-shekel"
-    ],
-    "bear": [
-      "bear-bear-eyes",
-      "bear-no-code-projects",
-      "bear-rentgen"
     ],
     "uncategorized": [
       ".github",
@@ -232,6 +232,21 @@
     ]
   },
   "repos": [
+    {
+      "name": "bear-no-code-projects",
+      "url": "https://github.com/jerusalem-science-museum/bear-no-code-projects",
+      "description": null,
+      "status": "Active",
+      "exhibit": "bear",
+      "archived": false,
+      "language": "C",
+      "topics": [],
+      "last_updated": "2026-12-14T08:43:47Z",
+      "created_at": "2025-12-17T14:18:58Z",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
     {
       "name": "tru-conf-bias",
       "url": "https://github.com/jerusalem-science-museum/tru-conf-bias",
@@ -500,21 +515,6 @@
       "created_at": "2021-05-05T07:32:45Z",
       "stars": 1,
       "forks": 1,
-      "is_fork": false
-    },
-    {
-      "name": "bear-no-code-projects",
-      "url": "https://github.com/jerusalem-science-museum/bear-no-code-projects",
-      "description": null,
-      "status": "Maintenance",
-      "exhibit": "bear",
-      "archived": false,
-      "language": null,
-      "topics": [],
-      "last_updated": "2026-07-29T07:38:47Z",
-      "created_at": "2025-12-17T14:18:58Z",
-      "stars": 0,
-      "forks": 0,
       "is_fork": false
     },
     {

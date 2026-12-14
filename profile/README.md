@@ -1,6 +1,6 @@
 # Organization Repository Index
 
-**Last Updated:** 2026-12-07 11:07:02 UTC
+**Last Updated:** 2026-12-14 16:58:30 UTC
 
 **Total Repositories:** 96
 
@@ -32,7 +32,7 @@
 | Repo | Description | Language | Status | Last Updated |
 |------|-------------|----------|--------|--------------|
 | [bear-eyes](https://github.com/jerusalem-science-museum/bear-bear-eyes) | N/A | N/A | Dormant | 2025-12-17 |
-| [no-code-projects](https://github.com/jerusalem-science-museum/bear-no-code-projects) | N/A | N/A | Maintenance | 2026-07-29 |
+| [no-code-projects](https://github.com/jerusalem-science-museum/bear-no-code-projects) | N/A | C | Active | 2026-12-14 |
 | [rentgen](https://github.com/jerusalem-science-museum/bear-rentgen) | rfid reader for broken arm bear in exhibition | Shell | Active | 2026-11-25 |
 
 </details>
