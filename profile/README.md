@@ -1,8 +1,8 @@
 # Organization Repository Index
 
-**Last Updated:** 2026-12-14 16:58:30 UTC
+**Last Updated:** 2026-12-16 16:00:07 UTC
 
-**Total Repositories:** 96
+**Total Repositories:** 97
 
 
 📖 **[Museum Wiki](https://github.com/jerusalem-science-museum/.github/wiki)** - Documentation and guides
@@ -114,7 +114,7 @@
 | [connect-4-robot](https://github.com/jerusalem-science-museum/ftc-connect-4-robot) | An Elephant robotics arm that plays Connect 4 against a visi | Python | Maintenance | 2026-06-23 |
 | [dropping-drops](https://github.com/jerusalem-science-museum/ftc-dropping-drops) | N/A | Python | Dormant | 2026-04-05 |
 | [gatorade-water-drawings](https://github.com/jerusalem-science-museum/ftc-gatorade-water-drawings) | a simpler version of the gatorade running man from water dro | Python | Dormant | 2026-05-20 |
-| [lazer-drawing](https://github.com/jerusalem-science-museum/ftc-lazer-drawing) | N/A | Python | Maintenance | 2026-06-18 |
+| [lazer-drawing](https://github.com/jerusalem-science-museum/ftc-lazer-drawing) | An interactive exhibit at the Jerusalem Science Museum where | Python | Active | 2026-12-16 |
 | [photogrammetry](https://github.com/jerusalem-science-museum/ftc-photogrammetry) | a multicam setup for creating a 3d model of a visitor's head | Python | Maintenance | 2026-08-21 |
 | [photopolymer](https://github.com/jerusalem-science-museum/ftc-photopolymer) | N/A | N/A | Dormant | 2025-12-17 |
 | [shoes-ai](https://github.com/jerusalem-science-museum/ftc-shoes-ai) | a webpage that lets you describe a shoe and using openAI gen | JavaScript | Dormant | 2026-05-28 |
@@ -168,10 +168,11 @@
 </details>
 
 <details>
-  <summary><strong>Truth Exhibition 2027</strong> (6 repos)</summary>
+  <summary><strong>Truth Exhibition 2027</strong> (7 repos)</summary>
 
 | Repo | Description | Language | Status | Last Updated |
 |------|-------------|----------|--------|--------------|
+| [coin-detector](https://github.com/jerusalem-science-museum/tru-coin-detector) | Visitor puts a 10 NIS coin on a designated area and a magnet | Python | Active | 2026-12-16 |
 | [conf-bias](https://github.com/jerusalem-science-museum/tru-conf-bias) | Exhibit that demonstrates the confirmation bias | C++ | Active | 2026-12-02 |
 | [eye-tracking](https://github.com/jerusalem-science-museum/tru-eye-tracking) | eye tracking for the Truth Exhibition | JavaScript | Active | 2026-11-04 |
 | [fortune-teller](https://github.com/jerusalem-science-museum/tru-fortune-teller) | simple webapp that let's you choose which fortune teller see | HTML | Active | 2026-10-01 |

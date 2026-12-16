@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:58:30.336440",
-  "total_repos": 96,
+  "generated_at": "2026-12-16T16:00:07.040179",
+  "total_repos": 97,
   "by_status": {
     "Active": [
       ".github",
@@ -9,8 +9,10 @@
       "bear-rentgen",
       "energy-light-a-fire",
       "ftc-cartesian-polar-plotters",
+      "ftc-lazer-drawing",
       "leonardo-flying-wings",
       "space-rfid-what-to-take",
+      "tru-coin-detector",
       "tru-conf-bias",
       "tru-eye-tracking",
       "tru-fortune-teller",
@@ -30,7 +32,6 @@
       "energy-log-python",
       "energy-pendulum",
       "ftc-connect-4-robot",
-      "ftc-lazer-drawing",
       "ftc-photogrammetry",
       "illusions-no-code-projects",
       "train_outside"
@@ -106,18 +107,31 @@
     ]
   },
   "by_exhibit": {
-    "bear": [
-      "bear-bear-eyes",
-      "bear-no-code-projects",
-      "bear-rentgen"
+    "ftc": [
+      "ftc-WireBender-master",
+      "ftc-basicPoly",
+      "ftc-cartesian-polar-plotters",
+      "ftc-connect-4-robot",
+      "ftc-dropping-drops",
+      "ftc-gatorade-water-drawings",
+      "ftc-lazer-drawing",
+      "ftc-photogrammetry",
+      "ftc-photopolymer",
+      "ftc-shoes-ai"
     ],
     "tru": [
+      "tru-coin-detector",
       "tru-conf-bias",
       "tru-eye-tracking",
       "tru-fortune-teller",
       "tru-opinion-or-fact",
       "tru-polygraph",
       "tru-ten-shekel"
+    ],
+    "bear": [
+      "bear-bear-eyes",
+      "bear-no-code-projects",
+      "bear-rentgen"
     ],
     "uncategorized": [
       ".github",
@@ -152,18 +166,6 @@
       "energy-pendulum",
       "energy-skip-sceen",
       "energy-transformator"
-    ],
-    "ftc": [
-      "ftc-WireBender-master",
-      "ftc-basicPoly",
-      "ftc-cartesian-polar-plotters",
-      "ftc-connect-4-robot",
-      "ftc-dropping-drops",
-      "ftc-gatorade-water-drawings",
-      "ftc-lazer-drawing",
-      "ftc-photogrammetry",
-      "ftc-photopolymer",
-      "ftc-shoes-ai"
     ],
     "leonardo": [
       "leonardo-browser",
@@ -232,6 +234,36 @@
     ]
   },
   "repos": [
+    {
+      "name": "ftc-lazer-drawing",
+      "url": "https://github.com/jerusalem-science-museum/ftc-lazer-drawing",
+      "description": "An interactive exhibit at the Jerusalem Science Museum where visitors draw on a touchscreen and an Arduino-controlled laser etches their designs onto satin fabric.",
+      "status": "Active",
+      "exhibit": "ftc",
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "last_updated": "2026-12-16T15:56:12Z",
+      "created_at": "2025-12-17T14:27:38Z",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
+    {
+      "name": "tru-coin-detector",
+      "url": "https://github.com/jerusalem-science-museum/tru-coin-detector",
+      "description": "Visitor puts a 10 NIS coin on a designated area and a magnet sensor detects it (it detects specifically 10 NIS coin, not any other coin). After detecting the coin, it plays some audio and shows a map of Jerusalem with a red path that the coin \"transmitted\" along the way.",
+      "status": "Active",
+      "exhibit": "tru",
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "last_updated": "2026-12-16T15:53:58Z",
+      "created_at": "2026-12-16T15:48:11Z",
+      "stars": 0,
+      "forks": 0,
+      "is_fork": false
+    },
     {
       "name": "bear-no-code-projects",
       "url": "https://github.com/jerusalem-science-museum/bear-no-code-projects",
@@ -648,21 +680,6 @@
       "topics": [],
       "last_updated": "2026-06-23T10:05:13Z",
       "created_at": "2025-11-24T11:07:39Z",
-      "stars": 0,
-      "forks": 0,
-      "is_fork": false
-    },
-    {
-      "name": "ftc-lazer-drawing",
-      "url": "https://github.com/jerusalem-science-museum/ftc-lazer-drawing",
-      "description": null,
-      "status": "Maintenance",
-      "exhibit": "ftc",
-      "archived": false,
-      "language": "Python",
-      "topics": [],
-      "last_updated": "2026-06-18T07:02:08Z",
-      "created_at": "2025-12-17T14:27:38Z",
       "stars": 0,
       "forks": 0,
       "is_fork": false
